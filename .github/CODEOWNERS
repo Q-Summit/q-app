@@ -1,25 +1,18 @@
-# Review ownership. Currently a single owner; once the org teams exist
-# (Settings > Teams), switch the default to @q-summit/it-team and the gated
-# paths to @q-summit/maintainers.
-#
-# Model: proposals (sketches, code) are team-wide; durable truth (decisions,
-# architecture, this governance) has a stricter gate.
-
-# Default: any IT team member can review.
-*                       @LukasStrickler
+# IT heads review all paths. Keep changes on pull requests.
+*                       @Q-Summit/it-heads
 
 # Durable truth: requires a maintainer's review.
-/docs/decisions/        @LukasStrickler
-/docs/architecture/     @LukasStrickler
+/docs/decisions/        @Q-Summit/it-heads
+/docs/architecture/     @Q-Summit/it-heads
 
 # Governance and automation: requires a maintainer's review.
-/.github/               @LukasStrickler
-/LICENSE.md             @LukasStrickler
-/COMMERCIAL.md          @LukasStrickler
-/CLA.md                 @LukasStrickler
-/NOTICE                 @LukasStrickler
-/PRIVACY.md             @LukasStrickler
-/SECURITY.md            @LukasStrickler
-/CODE_OF_CONDUCT.md     @LukasStrickler
-/CONTRIBUTING.md        @LukasStrickler
-/README.md              @LukasStrickler
+/.github/               @Q-Summit/it-heads
+/LICENSE.md             @Q-Summit/it-heads
+/COMMERCIAL.md          @Q-Summit/it-heads
+/CLA.md                 @Q-Summit/it-heads
+/NOTICE                 @Q-Summit/it-heads
+/PRIVACY.md             @Q-Summit/it-heads
+/SECURITY.md            @Q-Summit/it-heads
+/CODE_OF_CONDUCT.md     @Q-Summit/it-heads
+/CONTRIBUTING.md        @Q-Summit/it-heads
+/README.md              @Q-Summit/it-heads
